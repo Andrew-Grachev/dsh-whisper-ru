@@ -1,0 +1,17 @@
+# Голосовой ввод в профиле DSH включается построчно: снимаем disabled с нужных строк.
+# Порядок важен: сервис распознавания → транспорт браузер-хост → интерфейс записи.
+- id: speech-to-text
+  disabled: false
+  config:
+    defaultProvider: whisper-ru-local
+    language: ru
+- id: speech-to-text-sensevoice
+  disabled: false
+- id: api-speech-to-text
+  disabled: false
+- id: ui-voice-input
+  disabled: false
+# Провайдер локального распознавания через whisper.cpp.
+- insert:
+    - id: whisper-ru
+      name: '@local/dsh-whisper-ru'

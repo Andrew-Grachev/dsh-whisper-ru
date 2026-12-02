@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Whisper RU (local)",
+    "description": "Transcribes Russian speech on your machine with whisper.cpp — audio never leaves the host. Record in the chat composer and pick “Whisper large-v3-turbo (русский, локально)”. Requires whisper.cpp and a ggml model; see the README for setup."
+  }
+}
