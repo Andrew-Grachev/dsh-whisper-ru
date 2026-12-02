@@ -61,6 +61,16 @@ Language defaults to `ru` and is set by the bundle patch (`language: ru`); switc
 - Voice stopped working after a DSH update → align `dsh-experimental-voice-input-bundle` with the app version and `pnpm install` in the profile.
 - Run `./scripts/doctor.sh` to print versions, paths and profile wiring.
 
+## Updating
+
+```sh
+cd dsh-whisper-ru && git pull
+```
+
+Then reinstall the bundle from **Plugins** (or just restart DSH for a directory install). For the
+GitHub dependency the profile's `pnpm-lock.yaml` pins a commit; run `pnpm update @local/dsh-whisper-ru`
+in the profile directory to follow `main`, then restart DSH.
+
 ## Uninstall
 
 Remove the bundle in **Plugins**, delete `~/.local/share/whisper`, and `brew uninstall whisper-cpp` if it is no longer needed.
